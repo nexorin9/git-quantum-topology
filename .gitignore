@@ -1,0 +1,32 @@
+# Environment variables
+.env
+venv/
+.venv/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+target/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+
+# Cache directories
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+__pycache__/
+
+# Logs and data
+logs/
+data/
+tmp/
+temp/
+
+# Running files
+*.log
+*.tmp
+score.json

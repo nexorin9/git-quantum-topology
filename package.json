@@ -1,0 +1,52 @@
+{
+  "name": "git-quantum-topology",
+  "version": "1.0.0",
+  "description": "将 Git 版本控制系统的分支拓扑结构可视化为量子物理系统",
+  "type": "module",
+  "main": "src/index.tsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .ts,.tsx",
+    "format": "prettier --write 'src/**/*.{ts,tsx,css,html}'"
+  },
+  "keywords": [
+    "git",
+    "quantum",
+    "visualization",
+    "threejs",
+    "webgl"
+  ],
+  "author": "ChaosForge",
+  "license": "MIT",
+  "dependencies": {
+    "@types/react-router-dom": "^5.3.3",
+    "d3-selection": "^3.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.13.1",
+    "three": "^0.164.1",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@isomorphic-git/lightning-fs": "^4.6.2",
+    "@types/d3-selection": "^3.0.0",
+    "@types/node": "^20.19.37",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/three": "^0.183.1",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "prettier": "^3.3.0",
+    "terser": "^5.46.0",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3",
+    "vite": "^5.2.0"
+  }
+}
